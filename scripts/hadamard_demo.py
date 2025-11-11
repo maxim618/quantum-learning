@@ -4,14 +4,14 @@ from qiskit.quantum_info import Statevector
 from qiskit.visualization import plot_bloch_multivector
 import matplotlib.pyplot as plt
 
-# Проверка свойств матрицы Адамара
+# РџСЂРѕРІРµСЂРєР° СЃРІРѕР№СЃС‚РІ РјР°С‚СЂРёС†С‹ РђРґР°РјР°СЂР°
 H = (1 / np.sqrt(2)) * np.array([[1, 1],
                                  [1, -1]])
 
-print("Матрица Адамара H:\n", H)
+print("РњР°С‚СЂРёС†Р° РђРґР°РјР°СЂР° H:\n", H)
 print("\nH^2 =\n", H @ H)
 
-# Визуализация на сфере Блоха
+# Р’РёР·СѓР°Р»РёР·Р°С†РёСЏ РЅР° СЃС„РµСЂРµ Р‘Р»РѕС…Р°
 qc = QuantumCircuit(1)
 qc.h(0)
 state = Statevector.from_instruction(qc)
