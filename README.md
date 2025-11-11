@@ -37,3 +37,11 @@
 └── env\                      ← (опционально) локальные файлы окружения / ярлыки
     ├── activate_qiskit_env.bat
     └── qiskit-env.yml
+
+
+## Вентиль Адамара
+
+| Файл | Описание |
+|------|-----------|
+| [02_hadamard_gate.ipynb](notebooks/02_hadamard_gate.ipynb) | Теория, вывод формул, проверка унитарности и визуализация |
+| [hadamard_demo.py](scripts/hadamard_demo.py) | Минимальный пример для запуска через Python |
